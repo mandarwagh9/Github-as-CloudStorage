@@ -70,4 +70,4 @@ Here’s how the project is organized:
 - **Rate Limits**: GitHub’s API has rate limits, especially for free accounts, so be mindful of excessive requests.
 
 ## License
-This project is licensed under the MIT License. For more information, see the [LICENSE](LICENSE) file.
+This project is licensed under the MIT License.
